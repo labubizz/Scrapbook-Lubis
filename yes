@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrapbook Calendar - Oktober 2025</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #ffe6f7, #e6f0ff);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-weight: 700;
+      margin-bottom: 20px;
+      background: linear-gradient(90deg, #ff6ec7, #6a5acd);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .calendar {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 10px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .day-header {
+      font-weight: bold;
+      text-transform: uppercase;
+      background: #6a5acd;
+      color: white;
+      padding: 10px 0;
+      border-radius: 8px;
+    }
+
+    .day {
+      background: #fff;
+      border-radius: 10px;
+      padding: 10px;
+      min-height: 90px;
+      position: relative;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+      overflow: visible;
+      z-index: 1;
+    }
+
+    .day:hover {
+      transform: scale(1.05);
+      z-index: 5;
+    }
+
+    .day-number {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      background: #ff6ec7;
+      border-radius: 50%;
+      margin: 5px auto 0;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .dot-content {
+      opacity: 0;
+      visibility: hidden;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%) translateY(10px);
+      width: 280px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      transition: all 0.3s ease;
+      z-index: 999;
+    }
+
+    .dot:hover + .dot-content {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .carousel-inner img {
+      border-radius: 10px;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .carousel-caption {
+      background: rgba(0, 0, 0, 0.5);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+Joshua Lubis<br>
+XI-1/16
+  <h1>Oktober 2025🗓</h1>
+
+  <div class="calendar">
+    <!-- Header Hari -->
+    <div class="day-header">Min</div>
+    <div class="day-header">Sen</div>
+    <div class="day-header">Sel</div>
+    <div class="day-header">Rab</div>
+    <div class="day-header">Kam</div>
+    <div class="day-header">Jum</div>
+    <div class="day-header">Sab</div>
+
+    <!-- Empty days sebelum 1 Oktober (Rab) -->
+    <div class="day"></div>
+    <div class="day"></div>
+    <div class="day"></div>
+
+    <!-- Tanggal 1–14 -->
+    <div class="day"><div class="day-number">1</div></div>
+    <div class="day"><div class="day-number">2</div></div>
+    <div class="day"><div class="day-number">3</div></div>
+    <div class="day"> <div class="day-number">4</div>
+      <div class="dot"></div>
+      <div class="dot-content p-2">
+        <div id="carousel15" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+          <div class="carousel-inner">
+
+            <div class="carousel-item active">
+              <img src="https://images.unsplash.com/photo-1461897104016-0b3b00cc81ee?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Foto 1">
+              <div class="carousel-caption">
+                Balapan di jalan pasteur.
+              </div>
+            </div>
+<div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100" alt="Foto 2">
+              <div class="carousel-caption">
+               Mampir ke rumah teman.
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="https://media.istockphoto.com/id/2185584048/photo/close-up-on-a-burger-while-people-eat-at-a-fast-food-restaurant.webp?a=1&b=1&s=612x612&w=0&k=20&c=SerHTElfOTtzWX4migolhwKgRowFtELWk8ZgJAe3A50=" class="d-block w-100" alt="Foto 3">
+              <div class="carousel-caption">
+               Lomba makan burger di sekolah.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="day"><div class="day-number">5</div></div>
+    <div class="day"><div class="day-number">6</div></div>
+    <div class="day"><div class="day-number">7</div></div>
+    <div class="day"><div class="day-number">8</div></div>
+    <div class="day"><div class="day-number">9</div></div>
+    <div class="day"><div class="day-number">10</div></div>
+    <div class="day"><div class="day-number">11</div></div>
+    <div class="day"><div class="day-number">12</div></div>
+    <div class="day"><div class="day-number">13</div></div>
+    <div class="day"><div class="day-number">14</div></div>
+     <div class="day"> <div class="day-number">15</div>
+      <div class="dot"></div>
+      <div class="dot-content p-2">
+        <div id="carousel15" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+          <div class="carousel-inner">
+
+            <div class="carousel-item active">
+              <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400" class="d-block w-100" alt="Foto 1">
+              <div class="carousel-caption">
+                Jalan-jalan sore di taman kota.
+              </div>
+            </div>
+<div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=400" class="d-block w-100" alt="Foto 2">
+              <div class="carousel-caption">
+               Nongkrong di kafe favorit.
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1741983139985-7fff27fffc3f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100" alt="Foto 2">
+              <div class="carousel-caption">
+               Makan di warung terenak.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+   
+    <!-- Sisanya -->
+    <div class="day"><div class="day-number">16</div></div>
+    <div class="day"><div class="day-number">17</div></div>
+    <div class="day"><div class="day-number">18</div></div>
+    <div class="day"><div class="day-number">19</div></div>
+    <div class="day"><div class="day-number">20</div></div>
+    <div class="day"><div class="day-number">21</div></div>
+    <div class="day"><div class="day-number">22</div></div>
+    <div class="day"><div class="day-number">23</div></div>
+    <div class="day"><div class="day-number">24</div></div>
+    <div class="day"><div class="day-number">25</div></div>
+    <div class="day"><div class="day-number">26</div></div>
+    <div class="day"> <div class="day-number">27</div>
+      <div class="dot"></div>
+      <div class="dot-content p-2">
+        <div id="carousel15" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+          <div class="carousel-inner">
+
+            <div class="carousel-item active">
+              <img src="https://images.unsplash.com/photo-1552318744-8cdc310db580?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGZvb2QlMjBjb3JufGVufDB8fDB8fHww" class="d-block w-100" alt="Foto 1">
+              <div class="carousel-caption">
+                Menonton jagung panas.
+              </div>
+            </div>
+<div class="carousel-item">
+              <img src="https://plus.unsplash.com/premium_photo-1680807869780-e0876a6f3cd5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c2Nob29sfGVufDB8fDB8fHww" class="d-block w-100" alt="Foto 2">
+              <div class="carousel-caption">
+               Belajar di sekolah.
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="https://plus.unsplash.com/premium_photo-1661962490034-2701d2fa672d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGJpZyUyMGJpcmR8ZW58MHx8MHx8fDA%3D" class="d-block w-100" alt="Foto 2">
+              <div class="carousel-caption">
+               Memamerkan burung besar saya.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="day"><div class="day-number">28</div></div>
+    <div class="day"><div class="day-number">29</div></div>
+    <div class="day"><div class="day-number">30</div></div>
+    <div class="day"><div class="day-number">31</div></div>
+  </div>
+ 
+  <br><button type="button" class="btn btn-outline-danger">Previous</button>
+  <button type="button" class="btn btn-outline-secondary">9</button>
+  <button type="button" class="btn btn-outline-secondary">11</button>
+  <button type="button" class="btn btn-outline-secondary">12</button>
+  <button type="button" class="btn btn-outline-primary">Next</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
